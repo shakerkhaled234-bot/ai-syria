@@ -1,0 +1,164 @@
+{
+  "Metadata": {
+    "title": "AI Syria — Learn to use AI the right way",
+    "description": "An educational prompt library and a lab that helps you improve your AI prompts, in Arabic and English."
+  },
+  "Nav": {
+    "home": "Home",
+    "prompts": "Prompt Library",
+    "lab": "Prompt Lab",
+    "myths": "Myth or Fact?",
+    "language": "العربية",
+    "languageShort": "ع",
+    "toggleTheme": "Toggle light and dark mode",
+    "openMenu": "Open menu",
+    "login": "Log in",
+    "account": "My account"
+  },
+  "Common": {
+    "copy": "Copy",
+    "copied": "Copied ✓",
+    "loading": "Loading…",
+    "backToLibrary": "Back to library"
+  },
+  "Home": {
+    "badge": "AI is a tool, not magic",
+    "title": "Results match your understanding",
+    "subtitle": "Learn to write clear prompts and understand why they work, instead of waiting for a magic button to do everything.",
+    "ctaPrimary": "Browse the library",
+    "ctaSecondary": "Try the lab",
+    "featuresTitle": "What you'll find here",
+    "f1Title": "An educational prompt library",
+    "f1Text": "Ready prompts for study, coding and work, each with an explanation of why it works.",
+    "f2Title": "The Prompt Lab",
+    "f2Text": "Write your prompt and let AI score it, improve it and explain what changed.",
+    "f3Title": "Myth or Fact?",
+    "f3Text": "Short articles that correct the most common misconceptions about AI.",
+    "mythLabel": "Myth",
+    "mythText": "“AI builds you a full website with one click.”",
+    "factLabel": "Fact",
+    "factText": "It speeds you up a lot, but if you don't understand what it writes, you can't fix the first bug."
+  },
+  "Prompts": {
+    "title": "Prompt Library",
+    "subtitle": "Ready prompts you fill in with your details, each with an explanation of why it works, so you learn to write your own.",
+    "searchLabel": "Search the library",
+    "searchPlaceholder": "Search: summary, interview, code…",
+    "all": "All",
+    "results": "{count, plural, =0 {No results} one {# prompt} other {# prompts}}",
+    "noResults": "Nothing found. Try another word or pick “All”."
+  },
+  "Prompt": {
+    "fillTitle": "Fill in the variables",
+    "fillHint": "Type your details and the prompt below updates live. Empty fields stay as they are.",
+    "useExample": "Fill with example",
+    "clear": "Clear fields",
+    "previewTitle": "Your prompt",
+    "whyTitle": "Why it works",
+    "beforeAfterTitle": "Before and after",
+    "beforeLabel": "What most people write",
+    "afterLabel": "The same request with this prompt",
+    "beforeNote": "Short and vague: the AI has to guess everything that's missing, so the result is generic.",
+    "tryBeforeInLab": "Try the weak version in the lab",
+    "favoriteAdd": "Save to favorites",
+    "favoriteRemove": "Saved ✓",
+    "favoriteError": "Couldn't save, please try again.",
+    "loginToSave": "Log in to save favorites"
+  },
+  "Lab": {
+    "title": "Prompt Lab",
+    "subtitle": "Write a prompt the way you usually do. The AI will score it out of 10, write a better version, and explain what changed and why.",
+    "inputLabel": "Your prompt",
+    "placeholder": "e.g. Make me a study plan for databases",
+    "chars": "{count} / 4000",
+    "submit": "Improve my prompt",
+    "submitting": "Analyzing…",
+    "remaining": "{count, plural, =0 {No tries left today} one {# try left today} other {# tries left today}}",
+    "scoreLabel": "Score",
+    "improvedTitle": "Improved version",
+    "placeholderNote": "Text in [brackets] is information only you know. Replace it before using the prompt.",
+    "changesTitle": "What changed and why",
+    "loginTitle": "The lab is for members",
+    "loginText": "To keep it free for everyone, each account gets 5 tries a day. Signing up is free and takes a minute.",
+    "loginCta": "Log in",
+    "privacyNote": "Don't include personal information (name, phone, address). Your text is sent to an external AI provider, and free plans may use data to improve their products.",
+    "privacyLink": "Privacy policy",
+    "tipsTitle": "What raises the score?",
+    "tip1": "Goal: what exactly do you want?",
+    "tip2": "Context: who you are and what it's for.",
+    "tip3": "Constraints: length, level, what to avoid.",
+    "tip4": "Format: table? bullets? steps?",
+    "errors": {
+      "invalid": "The prompt must be between 10 and 4000 characters.",
+      "auth": "Your session expired. Please log in again.",
+      "user_limit": "You've used today's 5 tries. Come back tomorrow, and meanwhile explore the library.",
+      "global_limit": "The lab hit its daily limit due to high demand. Please come back tomorrow, sorry!",
+      "ai_unavailable": "The AI is busy right now. This try wasn't counted, please retry shortly.",
+      "unknown": "Something unexpected happened. Please try again."
+    }
+  },
+  "Auth": {
+    "loginTitle": "Log in",
+    "signupTitle": "Create account",
+    "subtitle": "An account lets you save favorite prompts and use the lab.",
+    "google": "Continue with Google",
+    "or": "or with email",
+    "email": "Email",
+    "password": "Password",
+    "passwordHint": "At least 8 characters",
+    "submitLogin": "Log in",
+    "submitSignup": "Create account",
+    "submitting": "One moment…",
+    "toSignup": "No account? Create one",
+    "toLogin": "Have an account? Log in",
+    "checkEmail": "We sent you a confirmation link. Open it in this same browser to continue.",
+    "errors": {
+      "invalid_input": "Check your email, and that the password has at least 8 characters.",
+      "invalid_credentials": "Wrong email or password.",
+      "email_not_confirmed": "Please confirm your email first. Check your inbox.",
+      "user_exists": "An account with this email exists. Try logging in.",
+      "rate_limit": "Too many attempts. Wait a bit and try again.",
+      "callback": "Login didn't complete. Please try again.",
+      "generic": "Something went wrong. Please try again."
+    }
+  },
+  "Account": {
+    "title": "My account",
+    "signedInAs": "Signed in as {email}",
+    "signOut": "Sign out",
+    "favoritesTitle": "Favorites",
+    "noFavorites": "Nothing saved yet. Click “Save to favorites” on any prompt page.",
+    "historyTitle": "Lab history",
+    "noHistory": "You haven't tried the lab yet.",
+    "score": "{score}/10",
+    "showImproved": "Show improved version",
+    "statusFailed": "Didn't complete"
+  },
+  "Myths": {
+    "title": "Myth or Fact?",
+    "subtitle": "Short articles that separate what people say about AI from what's actually happening.",
+    "readMore": "Read article",
+    "back": "All articles",
+    "minutes": "{count} min read",
+    "mythLabel": "The myth",
+    "factLabel": "The fact"
+  },
+  "Privacy": {
+    "title": "Privacy policy"
+  },
+  "NotFound": {
+    "title": "Page not found",
+    "text": "The link may be wrong, or the page was removed.",
+    "back": "Back to home"
+  },
+  "Error": {
+    "title": "Something went wrong",
+    "text": "Something failed on our side. Try refreshing the page.",
+    "retry": "Try again"
+  },
+  "Footer": {
+    "tagline": "An educational project for a correct understanding of AI.",
+    "rights": "All rights reserved.",
+    "privacy": "Privacy policy"
+  }
+}

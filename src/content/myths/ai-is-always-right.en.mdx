@@ -1,0 +1,35 @@
+export const meta = {
+  title: "Is AI always right?",
+  description: "Why it can give you a wrong answer with full confidence, and how to protect yourself.",
+  myth: "If the AI says it confidently and in detail, it must be true.",
+  fact: "It can invent facts and sources with the same confidence. A confident tone is not evidence.",
+  minutes: 3,
+};
+
+## “Hallucination”: confident invention
+
+The AI models we chat with write the text most likely to come next, given what came before. They don't “know” whether a fact is true the way you do. So when there's no solid answer, a model may write one that **looks** right: a real-sounding book title, a precise number, a tidy link, all invented.
+
+This is called **hallucination**, and it happens even with the strongest models.
+
+## Where does it happen most?
+
+- **Precise numbers and statistics:** percentages, dates, prices.
+- **Sources:** names of books, articles and links.
+- **Recent topics:** things that happened after the model's training ended.
+- **Local details:** rules or systems specific to one country or university.
+- **Code:** functions or libraries that “look” real but don't exist.
+
+## How to protect yourself
+
+1. **Ask for the steps, not just the answer.** When you see the reasoning, you can spot where it breaks.
+2. **Tell it to admit uncertainty:** add “If you're not sure, say so” to your prompt.
+3. **Verify every number or source** before putting it in an assignment or report. Open the original yourself.
+4. **Run the code and test it.** “Written” doesn't mean “works”.
+5. **Use it where you have some knowledge,** so you can catch mistakes.
+
+> Simple rule: the more the result matters (a grade, money, health), the more you need to verify.
+
+## Try it yourself
+
+The [“Summarize a lecture for revision”](/prompts/lecture-summary-for-review) prompt has a line telling the AI “use only the text, and say if something is missing”. Notice how that one line reduces invention.

@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+/*
+  خط IBM Plex Sans Arabic: عربي ولاتيني متناسقين.
+  منحمّله من حزمة npm (fontsource) بدل Google Fonts وقت الـ build،
+  فالمشروع بيبني حتى لو النت ضعيف أو مقطوع، والخط بيتقدّم من نفس الموقع.
+*/
+@import "@fontsource/ibm-plex-sans-arabic/400.css";
+@import "@fontsource/ibm-plex-sans-arabic/500.css";
+@import "@fontsource/ibm-plex-sans-arabic/700.css";
+
+/* خلي كلاس dark: يشتغل لما يكون عنصر <html> عليه class="dark" (next-themes بيحطه) */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+  الهوية البصرية A: "تقني هادي"
+  منعرّف الألوان كمتغيرات CSS، والوضع الداكن بيبدّل قيمها بس.
+  هيك بالكود منكتب bg-background مثلاً، بدل ما نكتب لونين بكل مكان.
+*/
+:root {
+  /* الوضع الفاتح */
+  --background: #f8fafc;
+  --surface: #ffffff;
+  --border: #e2e8f0;
+  --foreground: #0f172a;
+  --muted: #475569;
+  --primary: #059669; /* زمردي أغمق شوي ليكون مقروء على الأبيض */
+  --primary-foreground: #ffffff;
+  --secondary: #0284c7;
+}
+
+.dark {
+  /* الوضع الداكن (الأساسي) */
+  --background: #0b1220;
+  --surface: #111a2e;
+  --border: #1e293b;
+  --foreground: #e5e7eb;
+  --muted: #94a3b8;
+  --primary: #10b981;
+  --primary-foreground: #04110c;
+  --secondary: #38bdf8;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-border: var(--border);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --font-sans: "IBM Plex Sans Arabic", system-ui, sans-serif;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
